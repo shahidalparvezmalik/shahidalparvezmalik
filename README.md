@@ -16,7 +16,12 @@ I lead and support dependable IT services, infrastructure operations, and practi
 
 ## Selected projects
 
-Projects are listed from newest to foundational. Each is a portfolio proof of concept, not a claim of production deployment.
+Projects are listed from newest to foundational. The catalogue has 13 numbered projects; #14 is proposed and unbuilt. ContinuVault (#13) is a public, MIT-licensed pre-release alpha, not a production deployment.
+
+### #13 · [ContinuVault — Persistent Memory, Continuous Intelligence](https://github.com/shahidalparvezmalik/continuvault)
+A self-hosted, local-first Second Brain for AI-agent workflows. Python, SQLite/FTS5, the CLI and Python API support cross-session project/task/work-history/checkpoint continuity, correction records, separately reviewed Markdown knowledge, and verified local backup/recovery. Optional Hermes and local MCP stdio integrations are available; MCP calls are manual, and Hermes was smoke-tested in one development runtime. The public MIT-licensed alpha `v0.1.0a1` passed the Python 3.11/3.14 Ubuntu CI matrix. OpenClaw is documented but untested. No production deployment or measured savings claim.
+
+Release: [v0.1.0a1 (alpha)](https://github.com/shahidalparvezmalik/continuvault/releases/tag/v0.1.0a1)
 
 ### #12 · [OpsAgent SafetyBench](https://github.com/shahidalparvezmalik/opsagent-safetybench)
 An experimental, synthetic-data, deterministic Python CLI that checks supplied response text against explicit rubrics for evidence, approval, escalation, and specified forbidden phrases. It does not call an AI model or connect to live systems; passing checks are not semantic safety certification and require human review.
@@ -63,14 +68,14 @@ ITSM reporting with 1,200 synthetic incidents, management KPIs, and a Power BI i
 
 ## Coming Soon
 
-### Proposed #13 · SaaS License & Access Hygiene Review (not built)
+### Proposed #14 · SaaS License & Access Hygiene Review (not built)
 A proposed synthetic-data review of sanitized SaaS exports for potentially unused seats, stale access, ownership gaps, and renewal-review items; any findings would be for human verification, with no live tenant connection or automated account changes. This direction reflects the FinOps Foundation's 2026 survey: 90% of respondents manage or plan to manage SaaS and 64% manage licensing. Microsoft's access-review guidance describes recurring reviews to verify who should retain access to applications and resources. [State of FinOps 2026](https://data.finops.org/) · [Microsoft Entra access reviews](https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews)
 
 ## Portfolio approach
 
-I use synthetic or sample data in portfolio demonstrations, make assumptions visible, and keep human accountability clear. The projects explore practical approaches; they do not claim production outcomes or measured business benefits.
+I use synthetic or sample data in portfolio demonstrations, make assumptions visible, and keep human accountability clear. The projects explore practical approaches; they do not claim production outcomes or measured business benefits. ContinuVault is the thirteenth numbered project and its initial public alpha has passed the Python 3.11/3.14 CI matrix; it is still a pre-release and has not been deployed in production.
 
-**Technologies and domains:** ITSM · IT Infrastructure · Windows Server · Active Directory · VMware · Citrix · Cisco · MikroTik · Networking · Python · PowerShell · Power BI · IT Procurement · Vendor Management
+**Technologies and domains:** ITSM · IT Infrastructure · Windows Server · Active Directory · VMware · Citrix · Cisco · MikroTik · Networking · Python · PowerShell · Power BI · SQLite · FTS5 · MCP · Hermes Agent · IT Procurement · Vendor Management
 
 ## Connect
 
