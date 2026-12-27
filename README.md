@@ -16,7 +16,10 @@ I lead and support dependable IT services, infrastructure operations, and practi
 
 ## Selected projects
 
-Projects are listed from newest to foundational. The catalogue has 13 numbered projects; #14 is proposed and unbuilt. ContinuVault (#13) is a public, MIT-licensed pre-release alpha, not a production deployment.
+Projects are listed from newest to foundational. The catalogue contains 14 numbered projects. ContinuVault (#13) is a public, MIT-licensed pre-release alpha, not a production deployment.
+
+### #14 · [SaaS License & Cost Intelligence](https://github.com/shahidalparvezmalik/saas-license-cost-intelligence)
+An interactive Streamlit prototype that helps IT teams review SaaS licences before renewal. It compares assigned seats with 30-day usage, flags subscriptions for review and estimates potential annual savings. The demo uses synthetic data; it does not change licences or measure realised savings.
 
 ### #13 · [ContinuVault — Persistent Memory, Continuous Intelligence](https://github.com/shahidalparvezmalik/continuvault)
 A self-hosted, local-first Second Brain for AI-agent workflows. Python, SQLite/FTS5, the CLI and Python API support cross-session project/task/work-history/checkpoint continuity, correction records, separately reviewed Markdown knowledge, and verified local backup/recovery. Optional Hermes and local MCP stdio integrations are available; MCP calls are manual, and Hermes was smoke-tested in one development runtime. The public MIT-licensed alpha `v0.1.0a1` passed the Python 3.11/3.14 Ubuntu CI matrix. OpenClaw is documented but untested. No production deployment or measured savings claim.
@@ -65,11 +68,6 @@ ITSM reporting with 1,200 synthetic incidents, management KPIs, and a Power BI i
 - [From AIOps to AgenticOps: Turning IT Signals into Governed Action](https://www.linkedin.com/pulse/from-aiops-agenticops-turning-signals-governed-action-malik-7fkgc/) — Risk-based autonomy, human authorization, and auditability. [Project #4](https://github.com/shahidalparvezmalik/agentic-it-operations)
 - [Infrastructure Health Checks: Turning Technical Signals into Operational Risk](https://www.linkedin.com/pulse/infrastructure-health-checks-turning-technical-signals-malik-d5dgc/) — Connecting infrastructure signals with service impact and operational decisions. [Project #3](https://github.com/shahidalparvezmalik/infrastructure-health-check)
 - [From ITSM Data to Better IT Operations Decisions](https://www.linkedin.com/pulse/from-itsm-data-better-operations-decisions-shahid-al-parvez-malik-7bbcc/) — Using ITSM measures to support service-management decisions. [Project #1](https://github.com/shahidalparvezmalik/it-operations-dashboard)
-
-## Coming Soon
-
-### Proposed #14 · SaaS License & Access Hygiene Review (not built)
-A proposed synthetic-data review of sanitized SaaS exports for potentially unused seats, stale access, ownership gaps, and renewal-review items; any findings would be for human verification, with no live tenant connection or automated account changes. This direction reflects the FinOps Foundation's 2026 survey: 90% of respondents manage or plan to manage SaaS and 64% manage licensing. Microsoft's access-review guidance describes recurring reviews to verify who should retain access to applications and resources. [State of FinOps 2026](https://data.finops.org/) · [Microsoft Entra access reviews](https://learn.microsoft.com/en-us/entra/id-governance/deploy-access-reviews)
 
 ## Portfolio approach
 
